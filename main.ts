@@ -1,7 +1,7 @@
 const { mkdirSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
 
-// The joke turns on contrast: hardware specs pitched as features versus a battery that dies exactly when the user needs the mouse; "perfect priority settings" sarcastically reframes that flaw as a deliberate design choice.
+// Misdirection: the spec-sheet flex sells RGB and polling as "features," then the battery dies the second the meeting starts — so "perfect priority settings" reads as sarcasm, not a perk.
 const entry =
   "My wireless mouse has 16 million RGB colors, 8000Hz polling, and a battery that dies exactly when the meeting starts — perfect priority settings.";
 
