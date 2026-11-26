@@ -1,7 +1,7 @@
 const { mkdirSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
 
-// Comedic angle: marketed specs (16 million RGB colors, 8000Hz polling) promise premium performance, but the battery dies at the exact moment of need — the meeting. "Perfect priority settings" sarcastically reframes that flaw as a deliberate design choice.
+// Comedic angle: marketed specs (16 million RGB colors, 8000Hz polling) promise premium performance, but the battery dies at the exact moment of need — the meeting. "Perfect priority settings" sarcastically reframes that flaw as a deliberate design choice. The joke lands as misdirection: the listener expects a feature brag and gets a failure report instead.
 const entry =
   "My wireless mouse has 16 million RGB colors, 8000Hz polling, and a battery that dies exactly when the meeting starts — perfect priority settings.";
 
